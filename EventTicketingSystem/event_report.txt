@@ -1,0 +1,23 @@
+=== DATA EVENT ===
+
+ID : 1
+Nama : Konser Musik Tulus
+Lokasi : Jogja Expo Center
+Tanggal : 2026-06-15 19:00:00
+Harga : 200000.0
+Kuota : 636
+----------------------
+ID : 2
+Nama : Tech Conference 2026
+Lokasi : Sahid Jaya Hotel
+Tanggal : 2026-07-10 09:00:00
+Harga : 75000.0
+Kuota : 199
+----------------------
+ID : 3
+Nama : Workshop Java OOP
+Lokasi : Lab Informatika UPN
+Tanggal : 2026-08-20 13:00:00
+Harga : 50000.0
+Kuota : 30
+----------------------
